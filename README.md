@@ -1,13 +1,12 @@
 # ISOFlasher
 
-A straightforward tool for finding, downloading, and flashing OS ISOs. Type an OS name, pick your options, and get it on a USB, no manual mirror hunting or checksum verification required.
+A straightforward tool for finding, downloading, and flashing (currently does not work) OS ISOs. Type an OS name, pick your options, and get it on a USB, no manual mirror hunting or checksum verification required.
 
 ## Features
 
 - **14 supported OSes** with verified direct download links and automatic SHA256 verification
 - **Fuzzy search** — typos and close matches are handled automatically ("Ubntu" → Ubuntu)
 - **Unknown OS support** — uses Groq (not Grok!) AI to find the official download page for any OS not on the list
-- **USB flashing** built in, with integrity verification before writing
 - **Windows ISOs** — redirects to Microsoft's official download page since Microsoft blocks automated downloads
 - Recommends Rufus when flashing isn't possible
 
@@ -74,7 +73,7 @@ Output will be in `dist\ISOFlasher.exe`.
 
 ## Notes
 
-- USB flashing requires administrator privileges on Windows
+- USB flashing is currently not working reliably and should not be used, use Rufus (rufus.ie) instead for flashing ISOs to USB
 - Windows ISOs cannot be downloaded automatically due to Microsoft's restrictions, the app will open the official Microsoft download page instead
 - For unknown OSes, ISOFlasher finds the download page and opens it in your browser, it does not attempt to download directly since the link may not be a direct ISO file
 
