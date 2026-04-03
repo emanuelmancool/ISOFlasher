@@ -76,6 +76,7 @@ Output will be in `dist\ISOFlasher.exe`.
 - USB flashing is currently not working reliably and should not be used, use Rufus (rufus.ie) instead for flashing ISOs to USB
 - Windows ISOs cannot be downloaded automatically due to Microsoft's restrictions, the app will open the official Microsoft download page instead
 - For unknown OSes, ISOFlasher finds the download page and opens it in your browser, it does not attempt to download directly since the link may not be a direct ISO file
+- Built with AI assistance
 
 ## License
 
